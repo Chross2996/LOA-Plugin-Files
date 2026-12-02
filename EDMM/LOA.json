@@ -4254,13 +4254,14 @@
       "destinations": [
         "LOWW"
       ],
-      "coordline": "DON_ERL",
+      "coordline": "DON_LKWU",
       "xfl": 370,
       "nextSectors": [
         "DON"
       ],
       "copText": "XDON",
-      "waypoints": []
+      "waypoints": [],
+      "remarks": "ERL-DON LOWW VIA BUDEX PROFILE"
     },
     {
       "destinations": [
