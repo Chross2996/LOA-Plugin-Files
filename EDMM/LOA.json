@@ -5316,7 +5316,7 @@
     }
   ],
   "WUR1": [
-      {
+    {
       "origins": [
         "ETAR",
         "ETOU"
@@ -5358,7 +5358,131 @@
       ]
     }
   ],
-    "HEF": [
+  "ALB": [
+    {
+      "origins": [
+        "EDDM"
+      ],
+      "xfl": 250,
+      "nextSectors": [
+        "BBG"
+      ],
+      "copText": "UPALA",
+      "waypoints": [
+        "UPALA"
+      ]
+    },
+    {
+      "origins": [
+        "EDDM"
+      ],
+      "xfl": 250,
+      "nextSectors": [
+        "BBG"
+      ],
+      "copText": "DOSIS",
+      "waypoints": [
+        "DOSIS"
+      ]
+    },
+    {
+      "origins": [
+        "EDDM"
+      ],
+      "xfl": 220,
+      "nextSectors": [
+        "WLD"
+      ],
+      "copText": "GOLMO",
+      "waypoints": [
+        "GOLMO"
+      ]
+    },
+    {
+      "origins": [
+        "ETSI"
+      ],
+      "xfl": 200,
+      "nextSectors": [
+        "BBG"
+      ],
+      "copText": "UPALA",
+      "waypoints": [
+        "UPALA"
+      ]
+    },
+    {
+      "destinations": [
+        "EDQA",
+        "EDQC",
+        "EDQD",
+        "EDQM",
+        "ETIC"
+      ],
+      "xfl": 140,
+      "nextSectors": [
+        "FRK"
+      ],
+      "copText": "UPALA",
+      "waypoints": [
+        "UPALA"
+      ]
+    },
+    {
+      "destinations": [
+        "EDDN"
+      ],
+      "xfl": 130,
+      "nextSectors": [
+        "FRK"
+      ],
+      "copText": "UPALA",
+      "waypoints": [
+        "UPALA"
+      ]
+    },
+    {
+      "destinations": [
+        "EDDE"
+      ],
+      "xfl": 250,
+      "nextSectors": [
+        "BBG"
+      ],
+      "copText": "UPALA",
+      "waypoints": [
+        "UPALA"
+      ]
+    },
+    {
+      "destinations": [
+        "EDDP",
+        "EDAC"
+      ],
+      "xfl": 290,
+      "nextSectors": [
+        "BBG"
+      ],
+      "copText": "UPALA",
+      "waypoints": [
+        "UPALA"
+      ]
+    },
+    {
+      "destinations": [
+        "EDMA"
+      ],
+      "xfl": 80,
+      "nextSectors": [
+        "DMNL"
+      ],
+      "copText": "MIQ",
+      "waypoints": [
+        "MIQ"
+      ]
+    }
+  ],
+  "HEF": [
     {
       "destinations": [
         "EDQM",
@@ -6189,7 +6313,7 @@
       ]
     }
   ],
-    "EPWWT": [
+  "EPWWT": [
     {
       "origins": [
         "EPWR"
