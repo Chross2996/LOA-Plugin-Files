@@ -754,6 +754,19 @@
     },
     {
       "destinations": [
+        "EDDF"
+      ],
+      "xfl": 240,
+      "nextSectors": [
+        "GED"
+      ],
+      "copText": "ADIBA",
+      "waypoints": [
+        "ADIBA"
+      ]
+    },
+    {
+      "destinations": [
         "EDDS"
       ],
       "xfl": 240,
