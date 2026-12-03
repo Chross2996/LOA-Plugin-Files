@@ -5274,7 +5274,7 @@
       "nextSectors": [
         "MRZ"
       ],
-      "coordline": "HEI_HRZ",
+      "coordline": "HEI_MRZ",
       "waypoints": [
         "OLUBI"
       ]
@@ -5289,7 +5289,7 @@
       "nextSectors": [
         "MRZ"
       ],
-      "coordline": "HEI_HRZ",
+      "coordline": "HEI_MRZ",
       "waypoints": [
         "BERIM"
       ]
@@ -5303,7 +5303,7 @@
       "nextSectors": [
         "MRZ"
       ],
-      "coordline": "HEI_HRZ",
+      "coordline": "HEI_MRZ",
       "waypoints": [
         "LAG"
       ]
